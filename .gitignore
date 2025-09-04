@@ -1,0 +1,21 @@
+﻿# Maven / Gradle
+target/
+!.mvn/wrapper/maven-wrapper.jar
+.gradle/
+build/
+
+# IDEs
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+.vscode/
+
+# OS / Misc
+.DS_Store
+Thumbs.db
+*.log
+
+# Node (if any frontend bits live here)
+node_modules/
